@@ -37,4 +37,4 @@ Pickup games run on group chats: someone books the field, counts heads, collects
 - **Tested.** 21 Jest test files, about 140 tests, covering payments math, payouts, deep links, notifications and translations.
 
 ## My role
-Designed, built and shipped by Mohammad Abu Shariha: product, mobile app, backend, payments, website and store releases. Source is private; happy to walk through it in an interview.
+I designed, built and shipped it: product, mobile app, backend, payments, website and store releases. Source is private; happy to walk through it in an interview.
